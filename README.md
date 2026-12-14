@@ -5,6 +5,15 @@
 
 ![Cygnus.svg](keymap-drawer/Cygnus.svg)
 
+### 変更履歴
+
+<details>
+<summary>出荷時（販売元の最終更新 2026-08-13）</summary>
+
+![出荷時のキーマップ](keymap-drawer/history/2026-08-13_factory.svg)
+
+</details>
+
 ---
 
 前まで使っていたキーボード/キーマップ
