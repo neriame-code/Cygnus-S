@@ -108,7 +108,38 @@
 
     sensors: sensors {
         compatible = "zmk,keymap-sensors";
-        sensors = <&left_encoder &right_encoder>;
-        triggers-per-rotation = <24>;
+        // 左エンコーダはnRF52のハードウェアQDECで読む（ec11ドライバの取りこぼし対策）
+        // 元に戻すときは &qdec0 を &left_encoder に戻し、L.overlayも戻す
+        sensors = <&qdec0 &right_encoder>;
+        triggers-per-rotation = <24>;  // 2パルスで1回反応（仕様上、反応するクリックで2パルス出るため）
     };
+};
+
+// ---- 左エンコーダ：nRF52 ハードウェア QDEC ----
+// ピンはec11の設定と同じ（A = D5 = P0.05, B = D0 = P0.02）
+&pinctrl {
+    qdec_default: qdec_default {
+        group1 {
+            psels = <NRF_PSEL(QDEC_A, 0, 5)>,
+                    <NRF_PSEL(QDEC_B, 0, 2)>;
+            bias-pull-up;
+        };
+    };
+
+    qdec_sleep: qdec_sleep {
+        group1 {
+            psels = <NRF_PSEL(QDEC_A, 0, 5)>,
+                    <NRF_PSEL(QDEC_B, 0, 2)>;
+            low-power-enable;
+        };
+    };
+};
+
+&qdec0 {
+    status = "disabled";      // 左手側のoverlayでのみ有効化
+    pinctrl-0 = <&qdec_default>;
+    pinctrl-1 = <&qdec_sleep>;
+    pinctrl-names = "default", "sleep";
+    steps = <48>;
+    led-pre = <0>;            // LEDピン未使用
 };

@@ -11,6 +11,7 @@
             ;
 };
 
-&left_encoder {
+// 左エンコーダはハードウェアQDECで読む（元に戻すときは下を left_encoder に戻す）
+&qdec0 {
     status = "okay";
 };
