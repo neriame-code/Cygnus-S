@@ -8,6 +8,8 @@ manifest:
       url-base: https://github.com/Dist16384
     - name: caksoylar  # <-- RGB LED
       url-base: https://github.com/caksoylar  
+    - name: kot149  # <-- layout-shift（JIS/US切替。glove43tbから移植）
+      url-base: https://github.com/kot149
 
   projects:
     - name: zmk
@@ -22,6 +24,9 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: v0.3
+    - name: zmk-layout-shift  # glove43tbから移植
+      remote: kot149
+      revision: v1
 
   self:
     path: config
