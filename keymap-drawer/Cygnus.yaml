@@ -1,0 +1,222 @@
+layout: {zmk_keyboard: Cygnus}
+layers:
+  DEFAULT:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - S
+  - D
+  - F
+  - G
+  - ''
+  - INT5
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - LCTRL
+  - INT4
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - LEFT WIN
+  - LEFT ALT
+  - ''
+  - {t: TAB, h: NUM_BRACKET}
+  - {t: BACKSPACE, h: SYMBOL_NUM}
+  - {t: SPACE, h: LEFT SHIFT}
+  - {t: SPACE, h: RIGHT SHIFT}
+  - {t: ENTER, h: ARROW}
+  - '&tog_ls'
+  NUM_BRACKET:
+  - '9'
+  - '8'
+  - '7'
+  - '6'
+  - '5'
+  - ''''
+  - '['
+  - ']'
+  - ''
+  - ''
+  - '4'
+  - '3'
+  - '2'
+  - '1'
+  - '0'
+  - ''
+  - ''
+  - '"'
+  - (
+  - )
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ':'
+  - '{'
+  - '}'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  SYMBOL_NUM:
+  - ^
+  - '%'
+  - '&'
+  - '|'
+  - '!'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '*'
+  - /
+  - +
+  - '-'
+  - '='
+  - ''
+  - ''
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '@'
+  - $
+  - '#'
+  - '~'
+  - ''
+  - ESCAPE
+  - ''
+  - _
+  - <
+  - '>'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  - BT CLR
+  ARROW:
+  - ''
+  - ''
+  - ''
+  - F12
+  - F5
+  - HOME
+  - PAGE DOWN
+  - PAGE UP
+  - END
+  - ''
+  - Ctl+A
+  - Ctl+S
+  - ''
+  - Ctl+F
+  - F2
+  - ''
+  - Ctl+PAGE UP
+  - LEFT
+  - DOWN
+  - UP ARROW
+  - RIGHT
+  - ''
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - ''
+  - Sft+Alt+TAB
+  - Ctl+PAGE DOWN
+  - Ctl+LEFT
+  - Ctl+DOWN
+  - Ctl+UP ARROW
+  - Ctl+RIGHT
+  - ''
+  - LEFT WIN
+  - ''
+  - ''
+  - ''
+  - ''
+  - LEFT SHIFT
+  - ''
+  - {type: held}
+  - PRINTSCREEN
+  MOUSE:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Ctl+W
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PAGE UP
+  - '&mkp MB1'
+  - '&mkp MB3'
+  - '&mkp MB2'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PAGE DOWN
+  - ''
+  - AltGr+F4
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
