@@ -1,7 +1,14 @@
 # 無線キーボード　Cygnusのファームウェアです。
 ## 使い方などは別途添付のマニュアルをご参照ください。
 
+## キーマップ
+
+![Cygnus.svg](keymap-drawer/Cygnus.svg)
+
 ---
+
+前まで使っていたキーボード/キーマップ
+→ https://github.com/neriame-code/zmk-config-glove43tb
 
 ## 現状の課題・違和感リスト
 
