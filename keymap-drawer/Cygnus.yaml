@@ -40,7 +40,7 @@ layers:
   - ''
   - {t: TAB, h: NUM_BRACKET}
   - {t: BACKSPACE, h: SYMBOL_NUM}
-  - {t: SPACE, h: LEFT SHIFT}
+  - {t: '-', h: LEFT SHIFT}
   - {t: SPACE, h: RIGHT SHIFT}
   - {t: ENTER, h: ARROW}
   - '&tog_ls'
