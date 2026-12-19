@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - ''
+  - ESCAPE
   - INT5
   - H
   - J
@@ -37,7 +37,7 @@ layers:
   - /
   - LEFT WIN
   - LEFT ALT
-  - ''
+  - PRINTSCREEN
   - {t: TAB, h: NUM_BRACKET}
   - {t: BACKSPACE, h: SYMBOL_NUM}
   - {t: '-', h: LEFT SHIFT}
@@ -60,7 +60,7 @@ layers:
   - '2'
   - '1'
   - '0'
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - '"'
   - (
@@ -79,9 +79,9 @@ layers:
   - '}'
   - ''
   - ''
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
   - ''
   - ''
@@ -104,7 +104,7 @@ layers:
   - +
   - '-'
   - '='
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - '0'
   - '1'
@@ -123,9 +123,9 @@ layers:
   - '>'
   - ''
   - ''
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - ''
   - {type: held}
   - ''
@@ -148,7 +148,7 @@ layers:
   - ''
   - Ctl+F
   - F2
-  - ''
+  - {t: ▽, type: trans}
   - Ctl+PAGE UP
   - LEFT
   - DOWN
@@ -167,15 +167,15 @@ layers:
   - Ctl+UP ARROW
   - Ctl+RIGHT
   - ''
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - ''
   - ''
   - LEFT SHIFT
   - ''
   - {type: held}
-  - PRINTSCREEN
+  - ''
   MOUSE:
   - ''
   - ''
@@ -192,7 +192,7 @@ layers:
   - ''
   - ''
   - ''
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - PAGE UP
   - '&mkp MB1'
@@ -211,9 +211,9 @@ layers:
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
