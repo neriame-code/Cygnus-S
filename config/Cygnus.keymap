@@ -47,7 +47,25 @@
 };
 
 / {
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+
+        combo_ime_en {
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+            key-positions = <6 7>;
+            bindings = <&kp INT5>;
+            layers = <0>;
+        };
+
+        combo_ime_ja {
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+            key-positions = <18 19>;
+            bindings = <&kp INT4>;
+            layers = <0>;
+        };
+    };
 
     macros {
         to_layer_0: to_layer_0 {
