@@ -3,3 +3,54 @@ on: [push, pull_request, workflow_dispatch]
 jobs:
   build:
     uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3
+
+  commit-firmware:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: commit-firmware
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: firmware
+          path: ${{ runner.temp }}/firmware
+
+      - name: Commit firmware
+        env:
+          HEAD_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          if [ -n "$(git diff --name-only "$GITHUB_SHA" HEAD -- . ':!firmware' ':!keymap-drawer')" ]; then
+            echo "main has newer changes; skipping"
+            exit 0
+          fi
+
+          rm -rf firmware
+          mkdir firmware
+          cp "$RUNNER_TEMP"/firmware/*.uf2 firmware/
+          git add -A firmware
+          if git diff --cached --quiet; then
+            echo "firmware unchanged"
+            exit 0
+          fi
+
+          subject="$(printf '%s\n' "${HEAD_MESSAGE:-Update firmware}" | head -n 1)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "[Firmware] $subject"
+
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          exit 1
