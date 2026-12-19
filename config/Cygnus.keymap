@@ -120,7 +120,7 @@
             bindings = <
 &kp N9        &kp N8        &kp N7        &kp NUMBER_6  &kp N5                          &kp SQT            &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none  &none
 &kp NUMBER_4  &kp NUMBER_3  &kp NUMBER_2  &kp NUMBER_1  &kp NUMBER_0  &none      &none  &kp DOUBLE_QUOTES  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &none  &none
-&none         &none         &none         &none         &none         &none      &none  &kp COLON          &kp LEFT_BRACE        &kp RIGHT_BRACE        &none  &none
+&none         &none         &none         &none         &none         &none      &none  &kp UNDERSCORE     &kp LEFT_BRACE        &kp RIGHT_BRACE        &none  &none
 &none         &none         &none         &none         &none         &none      &none  &none                                                                  &none
             >;
 
@@ -129,10 +129,10 @@
 
         SYMBOL_NUM {
             bindings = <
-&kp CARET     &kp PERCENT  &kp AMPERSAND  &kp PIPE   &kp EXCLAMATION                         &kp NUMBER_5    &kp NUMBER_6   &kp NUMBER_7      &kp NUMBER_8  &kp NUMBER_9
-&kp ASTERISK  &kp SLASH    &kp PLUS       &kp MINUS  &kp EQUAL        &none           &none  &kp NUMBER_0    &kp NUMBER_1   &kp NUMBER_2      &kp NUMBER_3  &kp NUMBER_4
-&kp AT_SIGN   &kp DOLLAR   &kp HASH       &kp TILDE  &none            &kp ESCAPE      &none  &kp UNDERSCORE  &kp LESS_THAN  &kp GREATER_THAN  &none         &none
-&none         &none        &none          &none      &none            &none           &none  &none                                                          &bt BT_CLR
+&kp CARET     &kp PERCENT  &kp AMPERSAND  &kp PIPE   &kp EXCLAMATION                         &kp NUMBER_5  &kp NUMBER_6   &kp NUMBER_7      &kp NUMBER_8  &kp NUMBER_9
+&kp ASTERISK  &kp SLASH    &kp PLUS       &kp MINUS  &kp EQUAL        &none          &none  &kp NUMBER_0  &kp NUMBER_1   &kp NUMBER_2      &kp NUMBER_3  &kp NUMBER_4
+&kp AT_SIGN   &kp DOLLAR   &kp HASH       &kp TILDE  &kp BACKSLASH    &kp GRAVE      &none  &kp COLON     &kp LESS_THAN  &kp GREATER_THAN  &none         &none
+&none         &none        &none          &none      &none            &none          &none  &none                                                          &bt BT_CLR
             >;
 
             sensor-bindings = <&sensor_rotate_kp C_VOLUME_DOWN C_VOLUME_UP>;
@@ -141,9 +141,9 @@
         ARROW {
             bindings = <
 &none         &none      &none      &kp F12    &kp F5                                          &kp HOME      &kp PAGE_DOWN  &kp PAGE_UP       &kp END        &none
-&kp LC(A)     &kp LC(S)  &none      &kp LC(F)  &kp F2     &none                &kp RC(PAGE_UP)    &kp LEFT      &kp DOWN       &kp UP_ARROW      &kp RIGHT      &none
-&kp LC(Z)     &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(B)  &kp LS(LA(TAB))      &kp RC(PAGE_DOWN)  &kp RC(LEFT)  &kp RC(DOWN)   &kp RC(UP_ARROW)  &kp RC(RIGHT)  &none
-&kp LEFT_WIN  &none      &none      &none      &none      &kp LEFT_SHIFT       &none              &none                                                         &kp PRINTSCREEN
+&kp LC(A)  &kp LC(S)  &none      &kp LC(F)  &kp F2     &none                &kp RC(PAGE_UP)    &kp LEFT      &kp DOWN       &kp UP_ARROW      &kp RIGHT      &none
+&kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(B)  &kp LS(LA(TAB))      &kp RC(PAGE_DOWN)  &kp RC(LEFT)  &kp RC(DOWN)   &kp RC(UP_ARROW)  &kp RC(RIGHT)  &none
+&none      &none      &none      &none      &none      &kp LEFT_SHIFT       &none              &none                                                         &kp PRINTSCREEN
             >;
         };
 
