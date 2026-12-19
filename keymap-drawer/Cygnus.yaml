@@ -233,3 +233,9 @@ combos:
 - p: [30, 31]
   k: '-'
   l: [DEFAULT]
+- p: [11, 12]
+  k: '&double_next'
+  l: [DEFAULT]
+- p: [19, 20]
+  k: '&double_next'
+  l: [DEFAULT]

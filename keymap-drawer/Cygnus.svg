@@ -327,6 +327,14 @@ path.combo {
 <rect rx="6" ry="6" x="574" y="131" width="28" height="26" class="combo"/>
 <text x="588" y="144" class="combo tap">-</text>
 </g>
+<g class="combo combopos-4">
+<rect rx="6" ry="6" x="98" y="78" width="28" height="26" class="combo"/>
+<text x="112" y="91" class="combo tap"><tspan style="font-size: 64%">&amp;double_ne…</tspan></text>
+</g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="631" y="78" width="28" height="26" class="combo"/>
+<text x="645" y="91" class="combo tap"><tspan style="font-size: 64%">&amp;double_ne…</tspan></text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 339)" class="layer-NUM_BRACKET">
