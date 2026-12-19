@@ -220,3 +220,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ''
+combos:
+- p: [6, 7]
+  k: INT5
+  l: [DEFAULT]
+- p: [18, 19]
+  k: INT4
+  l: [DEFAULT]
