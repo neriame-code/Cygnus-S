@@ -1,0 +1,14 @@
+#!/bin/sh
+remote="$1"
+top="$(git rev-parse --show-toplevel)"
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = "refs/heads/main" ] || continue
+  case "$local_sha" in
+    *[!0]*) ;;
+    *) continue ;;
+  esac
+  nohup sh "$top/.githooks/pull-after-ci.sh" "$remote" "$local_sha" </dev/null >/dev/null 2>&1 &
+done
+
+exit 0

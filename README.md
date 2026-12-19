@@ -95,3 +95,9 @@
 
 - 片手矢印操作は残したい
   - PDFやスライド閲覧時に右手だけで操作できる利便性が高いため維持する（ARROWレイヤー左手側のショートカット配置も維持）
+
+## 開発用の設定
+
+- clone したら `git config core.hooksPath .githooks` を実行する
+  - main に push すると、CI（ファームウェアのビルド・キーマップの描画）が終わった後に自動で pull する
+  - 経過は `.git/pull-after-ci.log` に残る
