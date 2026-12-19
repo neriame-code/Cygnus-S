@@ -40,7 +40,7 @@ layers:
   - PRINTSCREEN
   - {t: TAB, h: NUM_BRACKET}
   - {t: BACKSPACE, h: SYMBOL_NUM}
-  - {t: '-', h: LEFT SHIFT}
+  - {t: SPACE, h: LEFT SHIFT}
   - {t: SPACE, h: RIGHT SHIFT}
   - {t: ENTER, h: ARROW}
   - '&tog_ls'
@@ -226,4 +226,10 @@ combos:
   l: [DEFAULT]
 - p: [18, 19]
   k: INT4
+  l: [DEFAULT]
+- p: [24, 25]
+  k: '-'
+  l: [DEFAULT]
+- p: [30, 31]
+  k: '-'
   l: [DEFAULT]
