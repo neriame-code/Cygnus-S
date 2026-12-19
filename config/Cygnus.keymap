@@ -79,6 +79,20 @@
             bindings = <&kp MINUS>;
             layers = <0>;
         };
+
+        combo_double_next_left {
+            timeout-ms = <40>;
+            key-positions = <11 12>;
+            bindings = <&double_next>;
+            layers = <0>;
+        };
+
+        combo_double_next_right {
+            timeout-ms = <40>;
+            key-positions = <19 20>;
+            bindings = <&double_next>;
+            layers = <0>;
+        };
     };
 
     macros {
@@ -103,6 +117,12 @@
             bindings = <&msc>, <&msc>;
 
             tap-ms = <20>;
+        };
+
+        double_next: double_next {
+            compatible = "zmk,behavior-double-next";
+            #binding-cells = <0>;
+            timeout-ms = <1000>;
         };
 
         bspc_layer: backspace_layer {
